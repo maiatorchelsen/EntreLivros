@@ -1,0 +1,238 @@
+{
+  "livros": [
+    {
+      "id": "1",
+      "titulo": "IT: A Coisa",
+      "autor": "Stephen King",
+      "genero": "Terror",
+      "paginas": "1104",
+      "editora": "Suma de letras",
+      "ano": 2014,
+      "sinopse": "Durante as férias de 1958, em uma pacata cidadezinha chamada Derry, um grupo de sete amigos começa a ver coisas estranhas. Um conta que viu um palhaço, outro que viu uma múmia. Finalmente, acabam descobrindo que estavam todos vendo a mesma coisa: um ser sobrenatural e maligno que pode assumir várias formas. É assim que Bill, Beverly, Eddie, Ben, Richie, Mike e Stan enfrentam a Coisa pela primeira vez.Quase trinta anos depois, o grupo volta a se encontrar. Mike, o único que permaneceu em Derry, dá o sinal ― uma nova onda de terror tomou a pequena cidade. É preciso unir forças novamente. Só eles têm a chave do enigma. Só eles sabem o que se esconde nas entranhas de Derry. Só eles podem vencer a Coisa.",
+      "imagem": "https://m.media-amazon.com/images/I/91g9Dvtf+jL._SL1500_.jpg",
+      "nomes": [
+        "Maiara"
+      ],
+      "comentarios": [
+        "excelente leitura "
+      ],
+      "notas": [
+        5
+      ]
+    },
+    {
+      "id": "2",
+      "titulo": "Recursão",
+      "autor": "Blake Crouch",
+      "genero": "Ficção Científica",
+      "paginas": "380",
+      "editora": "íntrinseca",
+      "ano": 2020,
+      "sinopse": "E se um dia memórias vívidas de coisas que nunca aconteceram se infiltrassem em sua mente, pintando em tons de cinza todas as suas certezas? As pessoas que você ama não fazem mais parte da sua vida. Tudo mudou. E o que você tinha de mais importante foi arrancado da sua existência, levando junto sua sanidade. É dessa premissa que Blake Crouch parte para contar a história de Recursão, que chega às livrarias em nova edição.",
+      "imagem": "https://m.media-amazon.com/images/I/81sKbyObEuL._SL1500_.jpg",
+      "nomes": [],
+      "comentarios": [],
+      "notas": []
+    },
+    {
+      "id": "3",
+      "titulo": "Nunca Minta",
+      "autor": "Freida McFadden",
+      "genero": "Suspense",
+      "paginas": "280",
+      "editora": "Record",
+      "ano": 2025,
+      "sinopse": "Quando Tricia e Ethan foram visitar a casa dos seus sonhos, eles não esperavam que os mistérios envolvendo o desaparecimento da antiga proprietária se tornariam seu maior pesadelo. Quantas mentiras uma pessoa é capaz de manter sem ser assombrada por elas? De Freida McFadden, autora do best-seller A empregada, Nunca minta é um thriller sinistro que deixa uma coisa bem clara: toda verdade tem um preço.",
+      "imagem": "https://m.media-amazon.com/images/I/81-Hk3onFyL._SL1500_.jpg",
+      "nomes": [],
+      "comentarios": [],
+      "notas": []
+    },
+    {
+      "id": "4",
+      "titulo": "Manual de assassinato para boas garotas: 1 ",
+      "autor": "Sally Hepworth",
+      "genero": "Suspense",
+      "paginas": "448",
+      "editora": "íntrinseca",
+      "ano": 2022,
+      "sinopse": "Todos em Little Kilton conhecem essa história. Andie Bell, a garota mais bonita e popular da escola, foi assassinada pelo namorado, Sal Singh, que se suicidou após o crime. Na época, não se falava em outra coisa. Cinco anos depois, Pip ainda vê as marcas que a tragédia deixou na cidade, desde as matérias tendenciosas da imprensa local até o ostracismo da família das vítimas.",
+      "imagem": "https://m.media-amazon.com/images/I/71fE-JgveUL._SL1500_.jpg"
+    },
+    {
+      "id": "68e8",
+      "titulo": "O segredo da empregada ",
+      "autor": "Freida McFadden",
+      "genero": "Suspense",
+      "paginas": "288",
+      "ano": "2024",
+      "editora": "Editora Arqueiro",
+      "sinopse": "Millie está de volta! A aguardada sequência de A empregada.\n\nMillie saiu da casa dos Winchesters e está mais uma vez procurando emprego. Agora o segredo que ela precisa proteger é mais sombrio ainda.\n\n\n\nAchar alguém que não faça mil perguntas sobre a vida – e o passado – de uma candidata a empregada costuma ser praticamente impossível. Por isso Millie mal consegue acreditar quando Douglas Garrick a contrata.\n\nO plano dela é trabalhar na casa da família por um período curto, de preferência sem atrair nenhuma atenção, até alcançar seu objetivo maior.",
+      "imagem": "https://m.media-amazon.com/images/I/81qwX4O+XIL._SL1500_.jpg",
+      "nomes": [
+        "Maiara"
+      ],
+      "comentarios": [
+        "gostei da leitura "
+      ],
+      "notas": [
+        4
+      ]
+    },
+    {
+      "id": "dbfe",
+      "titulo": "A empregada ",
+      "autor": "FREIDA McFADDEN",
+      "genero": "suspense",
+      "paginas": "288",
+      "ano": "2023-06-13",
+      "editora": "Editora Arqueiro",
+      "sinopse": "Todos os dias, Millie limpa a casa de Nina e Andrew Winchester de cima a baixo. Pega a filha deles na escola. Prepara refeições deliciosas para a família toda antes de poder se recolher e enfim comer o próprio jantar, sozinha em seu quarto minúsculo e claustrofóbico no sótão.\n\nQuando Nina passa a sujar todos os cômodos de propósito só para assisti-la limpar, Millie tenta não perder a cabeça. Quando ela conta mentiras perturbadoras sobre a própria filha e tortura psicologicamente o marido, que parece mais e mais fragilizado, Millie tenta ignorar.\nAfinal, com seu passado problemático, ela tem mais é que agradecer por ter conseguido esse emprego.",
+      "imagem": "https://m.media-amazon.com/images/I/81BdpMhm3iL._SL1500_.jpg",
+      "nomes": [
+        "Luisa",
+        "Lara",
+        "Carla"
+      ],
+      "comentarios": [
+        "ótima leitura",
+        "boa leitura intrigante",
+        "leitura média"
+      ],
+      "notas": [
+        4,
+        4,
+        5,
+        4.5
+      ],
+      "nome": [
+        "maiara"
+      ],
+      "Comentarios": [
+        "gostei bastante da leitura"
+      ]
+    },
+    {
+      "id": "4b9a",
+      "titulo": "A noite das Bruxas",
+      "autor": "Agatha Christie",
+      "genero": "suspense",
+      "paginas": "268",
+      "ano": "2020-11-16",
+      "editora": "HarperCollins",
+      "sinopse": "Em uma festa macabra de Dia das Bruxas organizada por Mrs. Ariadne Oliver, Joyce, uma adolescente com o costume de mentir para chamar a atenção, revela já ter testemunhado um assassinato. Ninguém acredita nela, mas, poucas horas depois, seu corpo é encontrado afogado próximo a uma bacia cheia de maçãs. Diante de um caso tão tenebroso, Mrs. Oliver decide pedir ajuda para a única pessoa que considera capaz de resolver um crime misterioso como esse e encontrar o culpado: o detetive Hercule Poirot.\n\n",
+      "imagem": "https://m.media-amazon.com/images/I/71SkL5rDqUL._SL1500_.jpg",
+      "nomes": [
+        "Maiara"
+      ],
+      "comentarios": [
+        "suspense de arrepiar"
+      ],
+      "notas": [
+        3.5
+      ]
+    },
+    {
+      "id": "8abb",
+      "titulo": "Harry Potter e a Ordem da Fênix: 5",
+      "autor": " Seguir J.K. Rowling",
+      "genero": "fantasia",
+      "paginas": "640",
+      "ano": "2017-08-19",
+      "editora": "Rocco",
+      "sinopse": "Harry não é mais um garoto. Aos 15 anos, continua sofrendo a rejeição dos Dursdley, sua estranha família no mundo dos 'trouxas'. Também continua contando com Rony Weasley e Hermione Granger, seus melhores amigos em Hogwarts, para levar adiante suas investigações e aventuras. Mas o bruxinho começa a sentir e descobrir coisas novas, como o primeiro amor e a sexualidade. Nos volumes anteriores, J. K. Rowling mostrou como Harry foi transformado em celebridade no mundo da magia por ter derrotado, ainda bebê, Voldemort, o todopoderoso bruxo das trevas que assassinou seus pais. Neste quinto livro da saga, o protagonista, numa crise típica da adolescência, tem ataques de mau humor com a perseguição da imprensa, que o segue por todos os lugares e chega a inventar declarações que nunca deu.",
+      "imagem": "https://m.media-amazon.com/images/I/81d6ESyPZwL._SL1500_.jpg",
+      "nomes": [],
+      "comentarios": [],
+      "notas": []
+    },
+    {
+      "id": "9dc0",
+      "titulo": "Capitães de areia",
+      "autor": "Jorge Amado",
+      "genero": "drama",
+      "paginas": "280",
+      "ano": "1937-03-01",
+      "editora": " Companhia de Bolso",
+      "sinopse": "Capitães da Areia, a história crua e comovente de meninos pobres que moram num trapiche abandonado em Salvador, é talvez o romance mais influente de Jorge Amado. Clássico absoluto dos livros sobre a infância abandonada, assombrou e encantou várias gerações de leitores e permanece hoje tão atual quanto na época em que foi escrito.",
+      "imagem": "https://m.media-amazon.com/images/I/81t7altQZxL._SY425_.jpg",
+      "nomes": [
+        "Maiara ",
+        "Carla",
+        "edecio"
+      ],
+      "comentarios": [
+        "Crianças que estudam para cangaceiro na escola da miséria e da exploração do homem.",
+        "excelente leitura",
+        "muito bom"
+      ],
+      "notas": [
+        5,
+        4.5,
+        4
+      ]
+    },
+    {
+      "id": "489c",
+      "titulo": "A hipótese do amor",
+      "autor": "Ali Hazelwood",
+      "genero": "Romance",
+      "paginas": "336",
+      "ano": "2022-07-05",
+      "editora": "Editora Arqueiro",
+      "sinopse": "Olive Smith, aluna do doutorado em Biologia da Universidade Stanford, acredita na ciência – não em algo incontrolável como o amor.\n\nDepois de sair algumas vezes com Jeremy, ela percebe que sua melhor amiga gosta dele e decide juntá-los. Para mostrar que está feliz com essa escolha, Olive precisa ser convincente: afinal, cientistas exigem provas.\n\nSem muitas opções, ela resolve inventar um namoro de mentira e, num momento de pânico, beija o primeiro homem que vê pela frente.",
+      "imagem": "https://m.media-amazon.com/images/I/81LTEfXYgcL._SY425_.jpg",
+      "nomes": [
+        "Loise"
+      ],
+      "comentarios": [
+        "Boa leitura"
+      ],
+      "notas": [
+        4.5
+      ]
+    },
+    {
+      "id": "2b9f",
+      "titulo": "Harry Potter e a Pedra Filosofal: 1",
+      "autor": "J.K. Rowling",
+      "genero": "fantasia",
+      "ano": "2017-08-19",
+      "paginas": "208",
+      "editora": "Rocco",
+      "sinopse": "Harry Potter é um garoto cujos pais, feiticeiros, foram assassinados por um poderosíssimo bruxo quando ele ainda era um bebê. Ele foi levado, então, para a casa dos tios que nada tinham a ver com o sobrenatural. Pelo contrário. Até os 10 anos, Harry foi uma espécie de gata borralheira: maltratado pelos tios, herdava roupas velhas do primo gorducho, tinha óculos remendados e era tratado como um estorvo.",
+      "imagem": "https://m.media-amazon.com/images/I/81ibfYk4qmL._SY425_.jpg",
+      "nomes": [],
+      "comentarios": [],
+      "notas": []
+    },
+    {
+      "id": "b6a9",
+      "titulo": "Pedra Papel Tesoura",
+      "autor": "Alice Feeney",
+      "genero": "suspense",
+      "ano": "2024-04-29",
+      "paginas": "288",
+      "editora": "Darkside Bokks",
+      "sinopse": "Há muito tempo as coisas andam erradas entre o sr. e a sra. Wright. O marido e roteirista Adam Wright é confessadamente um workaholic, e não consegue dar quase nenhuma atenção a tudo e a todos ao seu redor. Adam e Amelia estão casados há uma década, mas a paixão que um dia os uniu deu lugar a uma relação repleta de ressentimentos e brigas constantes. Determinados a dar uma última chance ao casamento, eles decidem passar um fim de semana romântico em um lugar aconchegante, bucólico e nada comum. No entanto, o que seria um retiro de reencontro se transforma em uma tempestade de neve onde perdemos a visibilidade diante de um jogo de ressentimentos, segredos e obsessão. Prepare-se para uma leitura eletrizante, onde nada é o que parece ser.",
+      "imagem": "https://m.media-amazon.com/images/I/715-TCHXB1L._SL1500_.jpg",
+      "nomes": [],
+      "comentarios": [],
+      "notas": []
+    },
+    {
+      "id": "edbb",
+      "titulo": "E não sobrou nenhum",
+      "autor": "Agatha Christie",
+      "genero": "suspense",
+      "ano": "2014-06-01",
+      "paginas": "400",
+      "editora": "globo editora",
+      "sinopse": "Uma ilha misteriosa, um poema infantil, dez soldadinhos de porcelana e muito suspense são os ingredientes com que Agatha Christie constrói seu romance mais importante. Na ilha do Soldado, antiga propriedade de um milionário norte-americano, dez pessoas sem nenhuma ligação aparente são confrontadas por uma voz misteriosa com fatos marcantes de seus passados.",
+      "imagem": "https://m.media-amazon.com/images/I/71u9uqTYBcL._SY466_.jpg",
+      "nomes": [],
+      "comentarios": [],
+      "notas": []
+    }
+  ]
+}

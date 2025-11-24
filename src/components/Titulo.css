@@ -1,0 +1,89 @@
+header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 4px 20px;
+    background: linear-gradient(90deg, #000000, #4b0082);
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    box-shadow: inset 0 0 30px rgba(0, 0, 0, 0.8);
+}
+h1{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #5A358C;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    font-weight: bolder;
+    font-size: xx-large;
+}
+h2{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color:#5A358C;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+    font-weight: bolder;
+  
+}
+.glass-btn {
+  padding: 12px 24px;
+  border-radius: 12px;
+  border: 1px solid rgba(175, 165, 154, 0.4);
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+.glass-btn .links {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.glass-btn:hover {
+  background: rgba(255, 255, 255, 0.25);
+  transform: translateY(-2px);
+}
+
+
+nav.glass-btn {
+  display: flex;
+  flex-direction: row; 
+  gap: 10px; 
+  align-items: center; 
+}
+
+nav.glass-btn a {
+  display: block; 
+  margin: 5px 0; 
+  padding: 10px 15px; 
+  border: 1px solid #ccc; 
+  border-radius: 8px; 
+  background-color: orangered; 
+  text-align: center; 
+}
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: large; 
+    text-align: center; 
+  }
+
+  h2 {
+    font-size: medium; 
+    text-align: center; 
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center; 
+    gap: 8px; 
+  }
+
+  nav a {
+    font-size: small; 
+    padding: 6px 8px; 
+  }
+}

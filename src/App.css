@@ -1,0 +1,149 @@
+/* Importa fonte moderna */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+/* Estilos globais */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+
+  color: #333;
+}
+
+#root {
+  text-align: center;
+ 
+}
+
+.logo {
+  height: 8rem;
+  padding: 3rem;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #846a9fcd);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #7b1bcaaa);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.card {
+  background: linear-gradient(135deg, #d0cfcf, #d9c5e8);
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+  overflow: hidden;
+  padding: 20px;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.card img {
+  width: 80%; 
+  object-fit: cover; 
+  border-radius: 20px;
+  box-shadow: #4b0082 0px 4px 8px;
+}
+
+.card img.new {
+  width: 40px; 
+  height: 40px;
+  object-fit: contain; 
+}
+
+.card h2 {
+  font-size: 1.5rem;
+  margin: 1rem 0;
+}
+.card p {
+  font-size: 1rem;
+  color: #555;
+}
+footer {
+  background: linear-gradient(90deg, #000000, #4b0082);
+  color: #fff;
+  padding: 20px 0;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  border-top-left-radius: 30px;
+  border-top-right-radius: 30px;
+}
+
+.logoins{
+  height: 4rem;
+  padding: 1rem;
+}
+footer a {
+  color: #ff6f61;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+footer a:hover {
+  color: #ff3b2f;
+}
+
+.contato {
+  display: flex;
+  align-items: center; 
+  justify-content: space-around; 
+  gap: 10px; 
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  body {
+    padding: 10px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr; /* Ajusta os cards para uma única coluna */
+    padding: 10px;
+  }
+
+  .card {
+    padding: 15px; /* Reduz o espaçamento interno dos cards */
+  }
+
+  footer {
+    padding: 15px 10px; /* Ajusta o espaçamento do rodapé */
+    text-align: center;
+  }
+
+  .contato {
+    flex-direction: column; /* Alinha logo e texto verticalmente em telas menores */
+    gap: 5px; /* Reduz o espaçamento entre os elementos */
+  }
+
+  .logoins {
+    height: 3rem; /* Reduz o tamanho do logo no rodapé */
+  }
+}
+
+header {
+  background: linear-gradient(90deg, #000000, #4b0082);
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+}
+
+h1 {
+  margin-bottom: 20px; /* Adiciona margem entre o título e os cards */
+}

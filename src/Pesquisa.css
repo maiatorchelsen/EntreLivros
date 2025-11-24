@@ -1,0 +1,60 @@
+html, body {
+  background: linear-gradient(135deg, #ceb4d3, #9050bc);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* Garante que o conteúdo ocupe toda a altura da janela */
+}
+
+.form-pesquisa {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+
+.campo-pesquisa {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  width: 300px;
+  font-size: large;
+ 
+}
+
+.btn-pesquisa {
+  background-color: #ff6600;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: large;
+}
+
+.btn-pesquisa:hover {
+  background-color: #7a14bf;
+}
+.grid-livros {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+  padding: 20px;
+}
+
+footer {
+  margin-top: auto; /* Empurra o footer para o final da página */
+  background: linear-gradient(90deg, #000000, #4b0082);
+  color: #fff;
+  padding: 20px 0;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}

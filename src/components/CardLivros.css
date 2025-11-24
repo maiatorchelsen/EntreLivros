@@ -1,0 +1,96 @@
+.p-sinopse {
+    margin-top: 1rem;
+    color: #5b595c;   
+    font-size: 0.85rem;
+    font-style: italic;
+    line-height: 1.4;
+    text-align: justify;
+}
+
+.card-livros {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: 1rem;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+.cards{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 40px;
+  row-gap: 12px;
+  padding: 0 20px;
+  
+}
+.btn-avaliar{
+  margin: 0 auto; /* Centraliza o botão horizontalmente */
+  display: block; /* Garante que o botão seja tratado como um bloco */
+  padding: 3px 18px;
+  background-color: coral;
+  font-size: larger;
+  color:beige;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+}
+.btn-avaliar:hover{
+  background-color: rgb(83, 9, 74);
+}
+.card-livros:hover {
+  transform: scale(1.02);
+}
+.card-livros .new{
+  width: 70px;
+  height: 70px;
+ 
+}
+
+.estrelas-link {
+    display: flex;
+    justify-content: space-around;
+    gap: 8px;
+    padding: 8px;
+}
+.card-livros img {
+  width: 200px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  
+}
+.new{
+  margin-bottom: 8px;
+  width: 20px;
+}
+.card-livros p {
+  margin: 0.5rem 0 0.25rem;
+  font-size: 1.2rem;
+  color: #333;
+  text-align: left;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.textcoment{
+  text-decoration: none;
+  font-size: larger;
+  font-family: Arial, Helvetica, sans-serif;
+  border: #360656 solid;
+  border-radius: 6px;
+  padding: 4px;
+}
+
+.textcard {
+    text-align: left;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+@media (max-width: 768px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
+@media (min-width: 769px) and (max-width: 1024px) {
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
